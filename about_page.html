@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About </title>
+  <meta name="robots" content="noindex,nofollow">
+  <!--page copying-->
+  <link rel="canonical" href="https://example.com/page/" />
+  <link rel="icon" type="logo_ra/png" sizes="32x32" href="logo_ra.png">
+</head>
+
+<style>
+ :root{
+      --bg: rgb(75, 216, 255);
+      --card:#ffffff;
+      --muted:#000000;
+      --accent:rgb(32, 194, 0);
+      --accent-700:rgb(32, 194, 0);
+      --radius:14px;
+      --max-w:1100px;
+      --gap:24px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .wrap{max-width:var(--max-w);margin:40px auto;padding:28px}
+
+    header{display:flex;align-items:center;gap:18px;margin-bottom:28px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-700));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px}
+    h1{font-size:28px;margin:0}
+    p.lead{margin:8px 0 0;color:var(--muted)}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:24px;background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.4));padding:28px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+
+    .grid{display:grid;grid-template-columns:1fr;gap:24px;margin-top:24px}
+
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 4px 14px rgba(2,6,23,0.04)}
+    h2{margin-top:0}
+
+    .features{display:flex;flex-direction:column;gap:12px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .badge{flex:0 0 46px;height:46px;border-radius:10px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+    @media(min-width:800px){
+      .hero{grid-template-columns:1fr 420px}
+      .grid{grid-template-columns:1fr 1fr}
+    }
+
+    /* small helper styles */
+    ul{padding-left:18px;margin:8px 0}
+    .muted{color:var(--muted)}
+    .cta-outline{display:inline-block;border:2px solid var(--accent);color:var(--accent);padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+
+</style>
+<body>
+
+  
+  <div class="wrap">
+    <header>
+      <div class="logo">LB</div>
+      <div>
+        <h1>About Launch Buddie</h1>
+        <p class="lead">Websites built with transparency, thoughtful support, and dependable follow-through for small businesses & nonprofits.</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h2>Our Vision</h2>
+        <p>At <strong>Launch Buddie</strong>, we build a web development experience where <strong>transparency</strong> and <strong>support</strong> are the foundation of every project. We’re here to make growth feel <em>easier, calmer, and built to last</em> — so your online presence can evolve with confidence.</p>
+
+        <div style="margin-top:16px">
+          <a class="cta" href="contact_us_page.html">Start your project</a>
+          <a class="cta-outline" href="#story" style="margin-left:12px">Read our story</a>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Quick Facts</h3>
+        <ul>
+          <li><strong>Who we serve:</strong> Small businesses & nonprofits</li>
+          <li><strong>Our approach:</strong> Transparent, supportive, dependable</li>
+          <li><strong>Focus:</strong> Clean, high-performing websites</li>
+        </ul>
+      </aside>
+    </section>
+
+    <main class="grid" style="margin-top:18px">
+      <article class="card" id="story">
+        <h2>Our Story</h2>
+        <p>I started Launch Buddie because I saw too many small businesses and nonprofits being priced out of quality web design — or paying for sites that didn’t reflect their vision. Web development shouldn’t be stressful or uncertain. It should be a partnership built on clarity, honest communication, and dependable follow-through.</p>
+
+        <p>That’s why I created Launch Buddie: to provide a space where clients feel heard, supported, and guided through simple systems that actually work. Whether you’re launching a community program, scaling a local shop, or refreshing your brand, we make the process straightforward and human.</p>
+
+        <h3 style="margin-top:18px">What to expect when we work together</h3>
+        <div class="features" style="margin-top:8px">
+          <div class="feature"><div class="badge">1</div><div><strong>Simple Systems</strong><div class="muted">Processes that make the project predictable and easy to follow.</div></div></div>
+          <div class="feature"><div class="badge">2</div><div><strong>Clear Communication</strong><div class="muted">You’ll always know what’s happening and why.</div></div></div>
+          <div class="feature"><div class="badge">3</div><div><strong>Dependable Follow-Through</strong><div class="muted">We finish what we start and support you after launch.</div></div></div>
+        </div>
+      </article>
+
+      <aside class="card">
+        <h2>Why Choose Us</h2>
+        <p>We treat every project as a partnership. Our work is guided by three simple values: <strong>trustworthy</strong>, <strong>clear</strong>, and <strong>friendly</strong>. You’ll get a website that looks great, performs well, and is built to last — without the confusion or hidden fees.</p>
+
+        <h3 style="margin-top:12px">Services we commonly provide:</h3>
+        <ul>
+          <li>Website design & development</li>
+          <li>Accessible, responsive builds</li>
+          <li>Maintenance & performance optimization</li>
+          <li>Nonprofit & small business-focused solutions</li>
+        </ul>
+
+        <div style="margin-top:16px">
+          <a class="cta" href="portfolio.html">View portfolio</a>
+        </div>
+      </aside>
+    </main>
+
+    <section class="card" style="margin-top:22px">
+      <h2>Ready to get started?</h2>
+      <p class="muted">If you want a clear, collaborative process and a website that supports your mission — we’re here to help.</p>
+      <div style="margin-top:12px">
+        <a class="cta" href="contact_us_page.html">Book a free consultation</a>
+        <a class="cta-outline" href="service_page.html" style="margin-left:12px">See services</a>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Launch Buddie — Websites with transparency & heart.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

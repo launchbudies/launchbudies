@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="blog_page.css" />
+       <meta name="robots" content="noindex,nofollow">
+  <!--page copying-->
+  <link rel="canonical" href="https://example.com/page/" />
+    <title>blog</title>
+     <link rel="icon" type="logo_ra/png" sizes="32x32" href="logo_ra.png">
+</head>
+<style>
+  body {
+      margin: 0;
+      box-sizing: border-box;
+      background-color: rgb(0, 200, 255);
+      font-family: Arial, sans-serif;
+    }
+
+  
+ /* ===== NAVIGATION ===== */
+    nav {
+      display: flex;
+      justify-content: space-between; /* left & right alignment */
+      align-items: center;
+      padding: 15px 30px;
+      position: relative;
+      background-color: rgba(255, 255, 255, 0);
+        color: #fff;
+    
+    }
+
+
+    .nav-links {
+      display: flex;
+      flex-direction: column;
+      visibility: hidden;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      position: absolute;
+      top: 60px;
+      left: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      z-index: 1000;
+      min-width: 150px;
+      background-color: #ffffff;
+      
+      transition: opacity 0.3s ease, max-height 0.3s ease;
+    }
+
+    .nav-links a {
+      padding: 10px;
+      text-decoration: none;
+      color: black;
+    }
+
+    .nav-links a:hover {
+      color: rgb(9, 162, 196);
+    }
+
+    .nav-links.show {
+      visibility: visible;
+      opacity: 1;
+      max-height: 500px;
+    }
+
+    /* ===== LOGO ===== */
+.rocket_logo {
+  height: 60px;          /* smaller for mobile */
+  width: auto;
+  margin-left: 260%;     /* pushes logo to right */
+  cursor: pointer;
+}
+
+/* ===== HAMBURGER ===== */
+
+.hamburger {
+  position: absolute;
+  left: 20px;            /* move it to the left */
+  top: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+color: #ffffff;
+  z-index: 10;           /* stays above everything */
+}
+
+ @media (min-width: 1024px) {
+      /* Hide hamburger on desktop */
+      .hamburger {
+        display: none;
+      }
+
+      /* Desktop navigation layout */
+      .nav-links {
+        position: static;
+        visibility: visible !important;
+        opacity: 1 !important;
+        display: flex !important;
+        flex-direction: row;
+        gap: 40px;
+        border: none;
+        box-shadow: none;
+        background: transparent;
+        max-height: none !important;
+        background-color: #ffffff00;
+      }
+
+      .nav-links a {
+        font-size: 18px;
+        font-weight: 500;
+        text-decoration: none;
+        color: black;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: rgb(53, 255, 53);
+      }
+
+       .rocket_logo {
+    height: 100px;       /* restore full size for desktop */
+    width: auto;
+    margin-left: auto;
+  }
+ }
+</style>
+
+  <nav>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+    <div class="nav-links" id="nav-links">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog_page.html">Blogs</a>
+      <a href="service_page.html">Services</a>
+      <a href="contact_us_page.html">Contact Us</a>
+    </div>
+    <a href="index.html"><img class="rocket_logo" src="logo_ra.png" alt="Rocket Logo"></a>
+  </nav>
+<body>
+   <body>
+ 
+
+  <main>
+    <article class="blog_container">
+      <a class="a_link" href="#">
+        <img src="image1.jpg" alt="">
+        <h2>coming soon</h2>
+        <p class="blog_content" >
+          Most small businesses want a professional site, 
+          but many fall into the trap of relying on drag-and-drop 
+          templates. While templates look cheap and quick, 
+          they come with hidden costs: slow load times, weak SEO, 
+          and limited customization. In this post,
+          we’ll break down why a hand-coded site using HTML, CSS,
+          and JavaScript gives you a long-term edge in visibility,
+          speed, and conversions.
+        </p>
+        <p>by launchbudie</p>
+      </a>
+    </article>
+
+    <article class="blog_container">
+      <a class="a_link" href="#">
+        <img src="image1.jpg" alt="">
+        <h2>coming soon</h2>
+        <p class="blog_content">
+          Most small businesses want a professional site, 
+          but many fall into the trap of relying on drag-and-drop 
+          templates. While templates look cheap and quick, 
+          they come with hidden costs: slow load times, weak SEO, 
+          and limited customization. In this post,
+          we’ll break down why a hand-coded site using HTML, CSS,
+          and JavaScript gives you a long-term edge in visibility,
+          speed, and conversions.
+        </p>
+        <p>by launchbudie</p>
+      </a>
+    </article>
+
+    <article class="blog_container">
+      <a class="a_link" href="#">
+        <img src="image1.jpg" alt="">
+        <h2>cpming soon</h2>
+        <p class="blog_content">
+          Most small businesses want a professional site, 
+          but many fall into the trap of relying on drag-and-drop 
+          templates. While templates look cheap and quick, 
+          they come with hidden costs: slow load times, weak SEO, 
+          and limited customization. In this post,
+          we’ll break down why a hand-coded site using HTML, CSS,
+          and JavaScript gives you a long-term edge in visibility,
+          speed, and conversions.
+        </p>
+        <p>by launchbudie</p>
+      </a>
+    </article>
+
+
+    <img class="clouds" src="clouds.png">
+  </main>
+
+ 
+</body>
+
+<script src="contact_us_page.js"></script>
+</html>

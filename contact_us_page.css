@@ -1,0 +1,142 @@
+
+
+main {
+  display: flex;
+  flex-direction: column; /* Stack text_box and button vertically */
+  align-items: center;     /* Center horizontally */
+  height: 68vh;           /* Full screen height */
+  gap: 20px;               /* Space between text_box and button */
+  margin-top: 23%;
+}
+
+
+
+.text_box{
+height:210px;
+width: 75%;
+background-color: #ffffff;
+border-radius: 6%;
+box-shadow: 3px 3px 10px rgb(43, 43, 43);
+}
+.text_box h1,
+.text_box p{
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;  
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.text_box h1{
+padding-top: 13%;
+}
+
+
+  .button {
+    position: absolute;
+    top: 80%;
+    z-index: 1;
+    padding: 15px 40px;
+    border-radius: 10px;
+    background-color: #15fd00;
+    color: rgb(0, 0, 0);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+
+  .button:hover {
+    background-color: #0099ff;
+    transform: scale(1.05);
+  }
+
+
+
+.clouds{
+  position: absolute;
+  bottom: 0;
+  height: 210px;
+  width: 100vw;
+
+}
+
+
+/* ✅ FIXED CLOUDS SECTION */
+.clouds {
+  position:fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+  object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+
+
+  /* --- MAIN SECTION --- */
+  main {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   margin: 0; /* remove any default margin */
+  padding: 0; /* remove padding at top */
+  }
+
+  .text_box {
+    margin: 0; /* remove top spacing */
+    width: 50%;
+    max-width: 600px;
+    height: auto;
+    padding: 10px 30px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  .text_box h1 {
+    font-size: 2rem;
+   
+  }
+
+  .text_box p {
+    font-size: 1.1rem;
+    padding: 0;
+    margin-bottom: 10%;
+  }
+
+  .button {
+    position: absolute;
+    top: 60%;
+    z-index: 1;
+    padding: 15px 40px;
+    border-radius: 10px;
+    background-color: #15fd00;
+    color: rgb(0, 0, 0);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+
+  .button:hover {
+    background-color: #0099ff;
+    transform: scale(1.05);
+  }
+
+
+
+ .clouds {
+  width: 100%;
+  height: auto;
+  display: block;
+margin-top: 20%;
+z-index: -1;
+position: absolute;
+
+}
+}
+

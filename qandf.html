@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="qandf.css" >
+  <meta name="robots" content="noindex,nofollow">
+  <!--page copying-->
+  <link rel="canonical" href="https://example.com/page/" />
+  <link rel="icon" type="logo_ra/png" sizes="32x32" href="logo_ra.png">
+</head>
+<body>
+    <section class="faq-section">
+  <h1 class="faq-title">Frequently Asked Questions</h1>
+  <p class="faq-subtitle">
+    Everything you need to know about working with us.
+  </p>
+
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What services do you offer?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          We specialize in custom website development,  performance optimization,
+          SEO-friendly builds, and ongoing site maintenance.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How long does it take to build a website?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Most projects take between 2–3 weeks depending on complexity, features, and content readiness.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you build mobile-friendly websites?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Yes. Every website we build is fully responsive and optimized for phones, tablets, and desktops.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Will my website be SEO optimized?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Absolutely. We follow on-page SEO best practices including fast loading, clean code,
+          proper heading structure, and meta optimization.
+        </p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you offer ongoing support?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>
+          Yes. We offer maintenance plans for updates and performance monitoring.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+<script>
+  const faqItems = document.querySelectorAll(".faq-item");
+
+  faqItems.forEach(item => {
+    const question = item.querySelector(".faq-question");
+
+    question.addEventListener("click", () => {
+      item.classList.toggle("active");
+    });
+  });
+</script>
+
+</html>

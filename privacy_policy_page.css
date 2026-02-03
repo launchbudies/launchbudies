@@ -1,0 +1,135 @@
+/* ===== NAVIGATION ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: relative;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+/* ===== MOBILE MENU (DEFAULT) ===== */
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  visibility: hidden;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  position: absolute;
+  top: 60px;
+  left: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  min-width: 150px;
+  background-color: #ffffff;
+  transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.nav-links a {
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.nav-links a:hover {
+  color: rgb(9, 162, 196);
+}
+
+/* When toggled */
+.nav-links.show {
+  visibility: visible;
+  opacity: 1;
+  max-height: 500px;
+}
+
+/* ===== HAMBURGER ===== */
+.hamburger {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000; /* make sure it's visible on white bg */
+  z-index: 10;
+}
+
+/* ===== LOGO ===== */
+.rocket_logo {
+  height: 60px;
+  width: auto;
+  margin-left: 260%;
+  cursor: pointer;
+}
+
+/* ===== DESKTOP VIEW ===== */
+@media (min-width: 1024px) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    position: static;
+    visibility: visible !important;
+    opacity: 1 !important;
+    display: flex !important;
+    flex-direction: row;
+    gap: 40px;
+    border: none;
+    box-shadow: none;
+    background: transparent;
+    max-height: none !important;
+  }
+
+  .nav-links a {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    transition: color 0.3s ease;
+  }
+
+  .nav-links a:hover {
+    color: rgb(53, 255, 53);
+  }
+
+  .rocket_logo {
+    height: 100px;
+    width: auto;
+    margin-left: 30%;
+  }
+}
+
+
+  :root{
+      --bg: rgb(54, 211, 255);; --card:#ffffff; --muted:#000000; --accent:#0ea5a4; --radius:12px;
+      --max:900px; --pad:20px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{background:var(--bg); color:#0f172a; margin:0; padding:40px 16px;  box-sizing: border-box;}
+    .wrapper{width:100%; max-width:var(--max);}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{height:56px;width:56px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#2563eb);display:grid;place-items:center;color:white;font-weight:700}
+    h1{font-size:1.4rem;margin:0;  }
+    .meta{color:var(--muted);font-size:0.95rem}
+    .card{background:var(--card);padding:var(--pad);border-radius:var(--radius);box-shadow: 3px 3px 10px rgb(43, 43, 43); }
+    h2{margin-top:1.25rem; color: rgb(3, 193, 3);}
+    p{line-height:1.6;margin:0.5rem 0}
+    ul{margin:0.5rem 0 1rem 1.1rem}
+    code{background:#eef2ff;padding:2px 6px;border-radius:6px;font-family:monospace}
+    .small{color:var(--muted);font-size:0.95rem}
+    footer{margin-top:18px;color:var(--muted);font-size:0.92rem}
+    .cta{display:inline-block;margin-top:8px;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,#06b6d4,#3b82f6);color:white;text-decoration:none}
+    @media (max-width:600px){body{padding:18px} .logo{height:48px;width:48px}  }
+    main{margin-left: 0%;}
+    @media (min-width: 1024px) {
+  /* Hide hamburger on desktop */
+    
+          main{margin-left: 30%;}
+    }
+      
+

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Put your description here.">
+  <!--for sharing the website a cross soial media-->
+  <meta property="og:title" content="Page Title">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://example.com/page">
+  <meta property="og:image" content="https://example.com/image.jpg">
+  <meta property="og:description" content="Brief description of the page">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!--page copying-->
+  <link rel="canonical" href="https://example.com/page/" />
+  <link rel="stylesheet" href="main_page.css" />
+  <title>home</title>
+  <link rel="icon" type="logo_ra/png" sizes="32x32" href="logo_ra.png">
+</head>
+
+<style>
+
+#box1,
+#box2 {
+  transition: background-color 0.9s ease;
+}
+
+
+#text{
+  padding-top: 0%;
+
+}
+
+
+.cta_button:hover {
+  background-color: #00e0ff;
+  transform: scale(1.07) translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 150, 255, 0.6);
+}
+
+.cta_button:active {
+  transform: scale(0.98);
+  box-shadow: 0 4px 10px rgba(0, 150, 255, 0.3);
+}
+ 
+p,
+h2 {
+  color: black;
+}
+
+/* Dark mode styles */
+@media (prefers-color-scheme: dark) {
+  p,
+  h2 {
+    color: white;
+  }
+}
+
+/* clouds*/
+
+.clouds {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  z-index: 0;
+}
+
+.cloud_box{
+width: 100%;
+height: 700px;
+background-color: rgb(255, 255, 255);
+}
+.sky_box{
+width: 100%;
+height: 700px;
+  background-color:  rgba(0, 0, 0, 0);
+}
+
+/* fooder mobile*/
+
+.footer {
+  background-color: rgb(46, 233, 46);
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  width: 94%;
+  position: relative; /* or fixed/absolute depending on layout */
+  bottom: 0;
+  margin-top: 2px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Footer Dark Mode */
+body.dark-mode .footer {
+  background-color: darkgreen;
+  color: white;
+}
+
+body.dark-mode .footer a {
+  color: white;
+}
+
+
+.hover-link img {
+  display: none;
+}
+
+
+/* === Dark Mode Nav Links === */
+body.dark-mode .nav-links a {
+  color: white;
+}
+
+/* Hover still works in dark mode */
+body.dark-mode .nav-links a:hover {
+  color: rgb(53, 255, 53);
+}
+
+/* === Dark Mode Footer Text === */
+body.dark-mode footer p {
+  color: white;
+}
+
+@media (min-width: 1024px) {
+
+
+.cloud_box{
+height: 1200px;
+width: 100%;
+}
+
+
+.clouds,
+.sky-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  z-index: 0;
+  aspect-ratio: 14 / 6;
+  position: relative;
+  transition: opacity 0.6s ease;
+}
+
+
+}
+
+</style>
+<body>
+<audio id="bg-music" loop>
+  <source src="birds-19624.mp3" type="audio/mp3" />
+</audio>
+
+<audio id="bg-music-dark" loop>
+  <source src="rain-and-thunder.mp3" type="audio/mp3" />
+</audio>
+
+
+ <nav>
+  <button class="hamburger" id="hamburger">&#9776;</button>
+    <div class="nav-links" id="nav-links">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog_page.html">Blogs</a>
+      <a href="service_page.html">Services</a>
+      <a href="contact_us_page.html">Contact Us</a>
+    </div>
+  <button class="toggle-btn2" onclick="changeColors()" id="toggle-btn">Toggle Dark Mode</button>
+</nav>
+
+  <main>
+  <div class="bg light"></div>
+  <div class="bg dark"></div>
+
+  <div class="move_index">
+  <img class="bussine_name" src="logo.png" loading="lazy" alt="logo">
+ 
+  <p id="text">Launch Buddie helps small businesses and
+     nonprofits grow online with transparent, dependable web development built to last.</p>
+</div>
+<a class="cta_button" href="contact_us_page.html">Let’s Get Started</a>
+
+  <img class="clouds" src="clouds.WebP" loading="lazy" alt="white clouds">
+
+<div id="box2" class="cloud_box">
+  <p>
+    At <strong>Launch Buddie</strong>, we believe building a website should feel 
+    simple, transparent, and supportive — not stressful.<br><br>
+
+    We help small businesses and nonprofits create clean, high-performing websites 
+    that truly reflect their vision.<br><br>
+
+    Our process is built on honest guidance, clear communication, and dependable 
+    follow-through — so your growth feels easier, calmer, and built to last.<br><br>
+
+    <a href="about_page.html" class="about-link">Learn more about us →</a>
+  </p>
+</div>
+
+<img class="sky-image" src="sky.WebP" alt="sky">
+
+<section class="services-preview">
+  <h2>Our Services</h2>
+
+  <div class="slider">
+    <div class="slides">
+
+      <div class="slide">
+        <img src="cloud_background.png" alt="Web Design">
+        <div class="slide-caption">
+          <h3>Starter  Website Package</h3>
+          <p>Perfect for small businesses and nonprofits who need a professional online presence without
+            the big‑agency price tag.</p>
+          <a href="service_page.html" class="slide-btn">Learn More →</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="cloud_background.png" alt="Website Maintenance">
+        <div class="slide-caption">
+          <h3>Standard Website Package</h3>
+          <p>Great for businesses that need a more complete site with room to grow.</p>
+          <a href="service_page.html" class="slide-btn">Learn More →</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="cloud_background.png" alt="SEO Optimization">
+        <div class="slide-caption">
+          <h3>Premium Website + Support</h3>
+          <p>The all-in-one package for businesses that want a website and a partner, not just a build.</p>
+          <a href="service_page.html" class="slide-btn">Learn More →</a>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="cloud_background.png" alt="Client Support">
+        <div class="slide-caption">
+          <h3>Website Maintenance & Support Plans</h3>
+          <p>Stay worry‑free while we handle the tech stuff.</p>
+          <a href="service_page.html" class="slide-btn">Learn More →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- navigation buttons -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+    <!-- dots -->
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-copy">
+      © 2026 Your Business Name. All rights reserved.
+    </p>
+
+    <ul class="footer-links">
+      <li><a href="#">Privacy</a></li>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+  
+<script src="main_page.js"></script>
+</body>
+</html>

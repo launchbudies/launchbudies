@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="contact_us_page.css" />
+       <meta name="robots" content="noindex,nofollow">
+  <!--page copying-->
+  <link rel="canonical" href="https://example.com/page/" />
+    <title>Contact Us</title>
+     <link rel="icon" type="logo_ra/png" sizes="32x32" href="logo_ra.png">
+</head>
+<style>
+
+  body{
+background-color: rgb(0, 200, 255);
+box-sizing: border-box;
+margin: 0;
+}
+
+ /* ===== NAVIGATION ===== */
+    nav {
+      display: flex;
+      justify-content: space-between; 
+    }
+
+
+    .nav-links {
+      display: flex;
+      flex-direction: column;
+      visibility: hidden;
+      position: absolute;
+      top: 60px;
+      left: 15px;
+      padding: 15px;
+      border: 1px solid #ccc;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      z-index: 1000;
+      background-color: #ffffff;
+    }
+
+    .nav-links a {
+      padding: 10px;
+      text-decoration: none;
+      color: black;
+    }
+
+
+    .nav-links.show {
+      visibility: visible;
+      opacity: 1;
+      
+    }
+
+    /* ===== LOGO ===== */
+.rocket_logo {
+  height: 60px;          /* smaller for mobile */
+  width: auto;
+ margin-left: 320%;    /* pushes logo to right */
+  cursor: pointer;
+}
+
+/* ===== HAMBURGER ===== */
+
+.hamburger {
+  position: absolute;
+  left: 20px;            /* move it to the left */
+  top: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+  z-index: 10;           /* stays above everything */
+}
+
+
+@media (min-width: 1024px) {
+.clouds {
+  position: fixed;
+  bottom: -15%;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: -1;  /* always behind */
+  object-fit: cover;
+}
+
+
+  /* Hide hamburger on desktop */
+      .hamburger {
+        display: none;
+      }
+
+      /* Desktop navigation layout */
+      .nav-links {
+        position: static;
+        visibility: visible !important;
+        
+        display: flex !important;
+        flex-direction: row;
+        gap: 40px;
+        border: none;
+        box-shadow: none;
+        background-color: #ffffff00;
+      }
+
+      .nav-links a {
+        font-size: 18px;
+        font-weight: 500;
+        text-decoration: none;
+        color: black;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: rgb(53, 255, 53);
+      }
+
+       .rocket_logo {
+    height: 100px;       /* restore full size for desktop */
+    width: auto;
+    margin-left: auto;
+  }
+}
+</style>
+<body>
+    <nav>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+    <div class="nav-links" id="nav-links">
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog_page.html">Blogs</a>
+      <a href="service_page.html">Services</a>
+      <a href="contact_us_page.html">Contact Us</a>
+    </div>
+    <a href="index.html"><img class="rocket_logo" src="logo_ra.png" alt="Rocket Logo"></a>
+  </nav>
+  <main>
+    <div class="text_box">
+  <h1>Let’s Build Your Website Together</h1>
+  <p>
+  Let’s bring your vision to life with a clean, high-performing website. Book a free consultation today.
+  </p>
+</div>
+
+<a class="button" href="https://form.jotform.com/253204101880142" >
+  Book Your Free Consultation
+</a>
+
+<img class="clouds" src="clouds.png">
+  
+  </main>
+ 
+</body>
+<script src="contact_us_page.js"></script>
+</html>

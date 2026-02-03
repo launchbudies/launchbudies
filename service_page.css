@@ -1,0 +1,216 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  background-color: rgb(0, 200, 255);
+}
+
+ /* ===== NAVIGATION ===== */
+    nav {
+      display: flex;
+      justify-content: space-between; /* left & right alignment */
+      align-items: center;
+      padding: 15px 30px;
+      position: relative;
+      background-color: rgba(255, 255, 255, 0);
+    
+    }
+
+
+    .nav-links {
+      display: flex;
+      flex-direction: column;
+      visibility: hidden;
+      
+      position: absolute;
+      top: 60px;
+      left: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+      z-index: 1000;
+      min-width: 150px;
+      background-color: #ffffff;
+      transition: opacity 0.3s ease, max-height 0.3s ease;
+    }
+
+    .nav-links a {
+      padding: 10px;
+      text-decoration: none;
+      color: black;
+    }
+
+    .nav-links a:hover {
+      color: rgb(9, 162, 196);
+    }
+
+    .nav-links.show {
+      visibility: visible;
+      opacity: 1;
+      max-height: 500px;
+    }
+
+    /* ===== LOGO ===== */
+
+    
+.rocket_logo {
+  height: 60px;          /* smaller for mobile */
+  width: auto;
+   margin-left: 260%;      /* pushes logo to right */
+  cursor: pointer;
+}
+
+/* ===== HAMBURGER ===== */
+
+.hamburger {
+  position: absolute;
+  left: 20px;            /* move it to the left */
+  top: 20px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+  z-index: 10;           /* stays above everything */
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.service_container {
+  background-color: aliceblue;
+  margin-top: 20%;
+  margin-right: 10%;
+  margin-left: 8%;
+  border-radius: 10px;
+  border: 2px black solid;
+  max-width: 90%;
+  justify-content: center;
+  padding: 20px;
+  word-wrap: break-word;
+  white-space: normal;
+  box-shadow: 3px 3px 10px rgb(43, 43, 43);
+}
+
+/* ✅ FIXED CLOUDS SECTION */
+.clouds {
+  position:fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+  object-fit: cover;
+}
+
+
+.service_container h2{
+ color: rgb(9, 162, 196);
+}
+
+
+  
+
+
+@media (min-width: 1024px) {
+
+  .clouds {
+  position:fixed;
+  bottom: -180px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: -1;
+  object-fit: cover;
+} 
+
+  .hamburger {
+    display: none;
+  }
+
+
+
+   /* Desktop navigation layout */
+      .nav-links {
+        position: static;
+        visibility: visible !important;
+        opacity: 1 !important;
+        display: flex !important;
+        flex-direction: row;
+        gap: 40px;
+        border: none;
+        box-shadow: none;
+        background: transparent;
+        max-height: none !important;
+        background-color: #ffffff00;
+      }
+
+      .nav-links a {
+        font-size: 18px;
+        font-weight: 500;
+        text-decoration: none;
+        color: black;
+        transition: color 0.3s ease;
+      }
+
+      .nav-links a:hover {
+        color: rgb(53, 255, 53);
+      }
+
+ .rocket_logo {
+    height: 100px;       /* restore full size for desktop */
+    width: auto;
+    margin-left: auto;
+  }
+
+  
+  main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 5%;
+    flex-wrap: wrap;
+    gap: 30px;
+  
+  }
+
+  /* ✅ Desktop service cards layout */
+  .service_container {
+    flex: 1 1 300px;
+    max-width: 350px;
+    margin: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    border: 1px solid #ffffff;
+    padding: 25px;
+     margin-top: 3%;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 3px 3px 10px rgb(43, 43, 43);
+  }
+
+  .service_container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  }
+
+  .service_container h2 {
+    font-size: 1.5rem;
+    color: rgb(9, 162, 196);
+    margin-bottom: 10px;
+  }
+
+  .service_container p {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+  }
+
+}
+
+
